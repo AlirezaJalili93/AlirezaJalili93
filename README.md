@@ -1,4 +1,4 @@
-# سلام، من علیرضا جلیلی هستم 👋
+# علیرضا جلیلی  
 # Hi, I'm Alireza Jalili
 
 <div align="center">
@@ -12,7 +12,7 @@
 
 ## 🧑‍💻 درباره من | About Me
 
-> **مهندس نرم‌افزار و مدیر محصول** با تخصص در سیستم‌های مالی و نظارتی، هوش مصنوعی و معماری‌های مدرن دوزبانه.  
+> **مدیر محصول و توسعه دهنده نرم‌افزار و ** با تخصص در سیستم‌های مالی و نظارتی، هوش مصنوعی و معماری‌های مدرن دوزبانه.  
 > **Software Engineer & Product Leader** specializing in financial supervision systems, AI agents, and enterprise bilingual architectures.
 
 - 🏦 طراحی و توسعه سامانه‌های نظارت بازار سرمایه، کشف دستکاری و تأمین مالی جمعی  
